@@ -3,7 +3,7 @@ Maintain this companion alongside its source.
 
 The README links ADR 0010 at the same immutable Core revision used for the
 installation example and the archive dependency in pyproject.toml. At Core
-`68f187710abe8fa89701f403ac76e904b3fec35d`, that ADR defines the node-control
+`b0dc5e299f35f41906ca844e162f5792deaba8b8`, that ADR defines the node-control
 route prefix and the separate workload-facing SDK. Existing foundation tests
 check the documented coordinate. Documentation alone does not prove a clean
 installation; the ordinary pinned Docker gate owns that evidence.

@@ -1,7 +1,7 @@
 Source: [pyproject.toml](../../pyproject.toml).
 Maintain this document alongside its source file. When the source or relevant imported contracts change, verify and update this companion in the same change.
 
-SDK #82 selects Core `68f187710abe8fa89701f403ac76e904b3fec35d` for the private Hello CPK product and its downstream packages. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
+The retained-image release selects Core `b0dc5e299f35f41906ca844e162f5792deaba8b8` so downstream Secrets and Interpreters can consume the same accepted Core. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
 
 Verification still pins
 PyJWT2.13.0/cryptography50.0.0; FastAPI adds
