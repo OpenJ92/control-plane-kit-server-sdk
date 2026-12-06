@@ -1,7 +1,7 @@
 Source: [pyproject.toml](../../pyproject.toml).
 Maintain this document alongside its source file. When the source or relevant imported contracts change, verify and update this companion in the same change.
 
-The Run Graph inspection release selects Core `c34eb3d2299bdc68fc961fa965aea8e633866e53` so downstream Secrets and Interpreters can consume the same accepted Core. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
+The same-image configuration replacement release selects Core `4d8d38fde3394bdb42db9cbc4100a676c12f7c02` so downstream Secrets and Interpreters can consume the same accepted Core. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
 
 Verification still pins
 PyJWT2.13.0/cryptography50.0.0; FastAPI adds

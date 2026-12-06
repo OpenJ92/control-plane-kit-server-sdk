@@ -6,7 +6,7 @@ import sys
 import tomllib
 
 
-ACCEPTED_CORE_SHA = "c34eb3d2299bdc68fc961fa965aea8e633866e53"
+ACCEPTED_CORE_SHA = "4d8d38fde3394bdb42db9cbc4100a676c12f7c02"
 ACCEPTED_DEPENDENCY = (
     "control-plane-kit-core @ "
     "https://github.com/OpenJ92/control-plane-kit/archive/"
