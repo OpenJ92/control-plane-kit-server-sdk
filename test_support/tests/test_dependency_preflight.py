@@ -12,7 +12,7 @@ import unittest
 ACCEPTED_DEPENDENCY = (
     "control-plane-kit-core @ "
     "https://github.com/OpenJ92/control-plane-kit/archive/"
-    "c34eb3d2299bdc68fc961fa965aea8e633866e53.zip"
+    "4d8d38fde3394bdb42db9cbc4100a676c12f7c02.zip"
     "#subdirectory=control-plane-kit-core"
 )
 ACCEPTED_VERIFICATION_DEPENDENCIES = (
@@ -85,7 +85,7 @@ class DependencyPreflightTests(unittest.TestCase):
             (
                 "mutable-ref",
                 accepted.replace(
-                    "c34eb3d2299bdc68fc961fa965aea8e633866e53.zip",
+                    "4d8d38fde3394bdb42db9cbc4100a676c12f7c02.zip",
                     "main.zip",
                 ),
             ),
@@ -99,7 +99,7 @@ class DependencyPreflightTests(unittest.TestCase):
             (
                 "wrong-full-sha",
                 accepted.replace(
-                    "c34eb3d2299bdc68fc961fa965aea8e633866e53",
+                    "4d8d38fde3394bdb42db9cbc4100a676c12f7c02",
                     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
                 ),
             ),
@@ -258,7 +258,7 @@ class DependencyPreflightTests(unittest.TestCase):
 
         self.assertEqual(completed.returncode, 0, completed.stderr)
         self.assertIn("dependency-preflight=accepted", completed.stdout)
-        self.assertIn("c34eb3d2299bdc68fc961fa965aea8e633866e53", completed.stdout)
+        self.assertIn("4d8d38fde3394bdb42db9cbc4100a676c12f7c02", completed.stdout)
 
     def test_mutable_or_wrong_coordinates_are_rejected_by_structured_preflight(self) -> None:
         for identity, document in self._mutations():
