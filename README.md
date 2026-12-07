@@ -4,7 +4,7 @@ Framework-neutral workload node-control SDK for Control Plane Kit.
 
 This repository is the separately installable workload-facing SDK boundary
 defined by
-[control-plane-kit ADR 0010](https://github.com/OpenJ92/control-plane-kit/blob/4d8d38fde3394bdb42db9cbc4100a676c12f7c02/docs/adr/0010-node-control-route-prefix-and-server-sdk.md).
+[control-plane-kit ADR 0010](https://github.com/OpenJ92/control-plane-kit/blob/0d4f13447a3b6159348cf113c4478a8114d9b8e7/docs/adr/0010-node-control-route-prefix-and-server-sdk.md).
 It consumes the pure node-control contracts published by
 `control-plane-kit-core`; core will never import this repository.
 
@@ -16,7 +16,7 @@ python -m pip install .
 
 It is not published to a package index. The base dependency is the immutable
 `control-plane-kit-core` source at
-`4d8d38fde3394bdb42db9cbc4100a676c12f7c02`; installing from a clean checkout
+`0d4f13447a3b6159348cf113c4478a8114d9b8e7`; installing from a clean checkout
 resolves that archive pin without requiring git.
 
 Signature-verification dependencies are isolated in one exact optional extra:
