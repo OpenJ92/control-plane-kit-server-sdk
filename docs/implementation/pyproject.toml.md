@@ -1,7 +1,7 @@
 Source: [pyproject.toml](../../pyproject.toml).
 Maintain this document alongside its source file. When the source or relevant imported contracts change, verify and update this companion in the same change.
 
-The retained-credential replacement release selects Core `0d4f13447a3b6159348cf113c4478a8114d9b8e7` so downstream Secrets and Interpreters can consume the same accepted Core. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
+The workspace lease renewal release selects Core `9e6a250649f0df1a00be0649e7384d7a69bbfaab` so downstream Secrets and Interpreters can consume the same accepted Core. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
 
 Verification still pins
 PyJWT2.13.0/cryptography50.0.0; FastAPI adds

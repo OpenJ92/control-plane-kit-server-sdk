@@ -16,7 +16,7 @@ PACKAGE_ROOT = SOURCE_ROOT / "control_plane_kit_server_sdk"
 CORE_DEPENDENCY = (
     "control-plane-kit-core @ "
     "https://github.com/OpenJ92/control-plane-kit/archive/"
-    "0d4f13447a3b6159348cf113c4478a8114d9b8e7.zip"
+    "9e6a250649f0df1a00be0649e7384d7a69bbfaab.zip"
     "#subdirectory=control-plane-kit-core"
 )
 VERIFICATION_DEPENDENCIES = [
@@ -179,7 +179,7 @@ for name in (
             "pip install .",
             "control_plane_kit_server_sdk",
             "__version__",
-            "0d4f13447a3b6159348cf113c4478a8114d9b8e7",
+            "9e6a250649f0df1a00be0649e7384d7a69bbfaab",
             "not published",
         ):
             with self.subTest(required=required):
