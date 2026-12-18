@@ -3,7 +3,7 @@ Maintain this document alongside its source file. When the source or relevant im
 
 The distribution/foundation suite retains exact metadata, dependency, package/export ownership and lazy import assertions. #22 adopted Core95452249 and added two neutral health key exports to the exact root inventory. #23 names the new private health FastAPI adapter in the existing narrow framework-import-owner inventory. No general import exemption is introduced; crypto ownership and actual behavioral assertions remain unchanged. Subprocess source imports are distinct from installed probes. Historical documentation-string and syntactic import checks are not crypto or runtime proofs.
 
-Core #2192 changes only the accepted dependency and README pin expectations, as
+Core #2194 changes only the accepted dependency and README pin expectations, as
 the earlier coordinate adoptions did; all
 existing metadata, source-import, export and negative assertions remain.
 
