@@ -1,7 +1,7 @@
 Source: [pyproject.toml](../../pyproject.toml).
 Maintain this document alongside its source file. When the source or relevant imported contracts change, verify and update this companion in the same change.
 
-The first management binding release selects Core `f06ac39fad30339f493949c9fbc19562e7f5a9c0` so downstream Secrets and Interpreters can consume the same accepted Core. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
+The explicit management edge release selects Core `c29ae0eb5fd49a3236c76bdd3d7bb4503ec402b4` so downstream Secrets and Interpreters can consume the same accepted Core. The SDK continues to expose the same verification and FastAPI extras. The dependency preflight and installed-package tests require this exact revision.
 
 Verification still pins
 PyJWT2.13.0/cryptography50.0.0; FastAPI adds
